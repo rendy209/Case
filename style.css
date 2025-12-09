@@ -1,0 +1,73 @@
+*{box-sizing:border-box}
+:root{
+  --accent:#0b49a8; /* biru mirip toko elektronik */
+  --muted:#6b7280;
+  --bg:#f7f8fb;
+}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Roboto,Arial;color:#111;background:var(--bg)}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.site-header{background:#fff;border-bottom:1px solid #e6e9ef;position:sticky;top:0;z-index:40}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand a{font-weight:700;color:var(--accent);text-decoration:none;font-size:20px}
+.main-nav a{margin:0 12px;color:#111;text-decoration:none;font-weight:600}
+.actions{display:flex;align-items:center;gap:12px}
+.search input{padding:8px 12px;border:1px solid #d1d5db;border-radius:8px;width:220px}
+.cart-btn{background:transparent;border:1px solid var(--accent);padding:8px 12px;border-radius:8px;color:var(--accent);font-weight:700;cursor:pointer}
+.hero{padding:36px 0;background:linear-gradient(90deg,rgba(11,73,168,0.06),transparent)}
+.hero-inner{max-width:640px}
+.hero h1{font-size:28px;margin:0 0 8px}
+.hero p{color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;border:none;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff}
+.products-section{padding:28px 0}
+.section-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{background:#fff;border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(13,19,33,0.06);display:flex;flex-direction:column}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+.card h3{font-size:16px;margin:10px 0 6px}
+.card p.price{font-weight:700;margin:0}
+.card .meta{color:var(--muted);font-size:13px;margin-top:6px}
+.card .actions{display:flex;gap:8px;margin-top:auto}
+.card .actions .btn{flex:1}
+.contact-section{padding:28px 0}
+.contact-card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(13,19,33,0.04)}
+.site-footer{padding:18px 0;background:#fff;border-top:1px solid #eaeef6;margin-top:28px}
+/* Popup styles */
+.popup{display:none;position:fixed;inset:0;background:rgba(10,11,12,0.45);backdrop-filter:blur(2px);align-items:center;justify-content:center}
+.popup-content{width:420px;background:#fff;border-radius:12px;padding:14px;box-shadow:0 18px 60px rgba(13,19,33,0.35)}
+.popup-header{display:flex;align-items:center;justify-content:space-between}
+.popup-header h3{margin:0}
+.close-x{background:transparent;border:none;font-size:20px;cursor:pointer}
+.cart-items{max-height:320px;overflow:auto;margin-top:12px}
+.cart-row{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #f1f3f7}
+.cart-img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+.remove-btn{background:#ff4d4f;color:#fff;border:none;padding:6px 8px;border-radius:8px;cursor:pointer}
+.cart-footer{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.cart-total{font-weight:700}
+.cart-actions{display:flex;gap:8px}
+/* responsive */
+@media (max-width:720px){
+  .header-inner{gap:10px}
+  .search input{width:120px}
+  .hero{padding:18px 0}
+  .popup-content{width:92%}
+}
+
+.hero-image img {
+    width: 1000px;      /* ➜ Lebar gambar */
+    height: 560px;     /* ➜ Tinggi gambar */
+    object-fit: cover; /* agar gambar rapi */
+    border-radius: 14px;
+}
+
+@media (max-width: 720px) {
+    .hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img {
+        width: 85%;
+        height: auto; /* biarkan menyesuaikan */
+    }
+}

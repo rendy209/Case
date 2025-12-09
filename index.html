@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YakaliGaCASE.id — Casing HP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#">YakaliGaCASE.id</a>
+      </div>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#produk">Produk</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <div class="search">
+          <input id="searchInput" placeholder="Cari casing, model, motif..." />
+        </div>
+        <button id="cartBtn" class="cart-btn">🛒 (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <h1>Lindungi HP-mu. Tunjukkan Gayamu &amp; Bergaya</h1>
+          <p>Pilih casing untuk semua merek. Material premium, desain trendy, pengiriman cepat.</p>
+          <a href="#produk" class="btn primary">Belanja Sekarang</a>
+        </div>
+        <div class="hero-image">
+          <img src="Iphone 12Pro.jpg" alt="hero" />
+        </div>
+      </div>
+    </section>
+
+    <section id="produk" class="container products-section">
+      <div class="section-header">
+        <h2>Produk Pilihan</h2>
+        <select id="filterBrand">
+          <option value="all">Semua Merek</option>
+          <option value="iphone">iPhone</option>
+          <option value="samsung">Samsung</option>
+          <option value="xiaomi">Xiaomi</option>
+        </select>
+      </div>
+
+      <div id="productsGrid" class="products-grid">
+        <!-- Produk akan dirender lewat JavaScript -->
+      </div>
+    </section>
+
+    <section id="contact" class="container contact-section">
+      <h2>Contact</h2>
+      <div class="contact-card">
+        <p>Instagram: <a href="#">@YakaliGaCASE.id</a></p>
+        <p>WhatsApp: <a href="https://wa.me/6289512345678">6289512345678</a></p>
+        <p>Email: <a href="mailto:yakaligacase@gmail.com">yakaligacase@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 YakaliGaCASE.id — Semua hak dilindungi</p>
+      <small>Desain terinspirasi oleh tata letak toko elektronik modern.</small>
+    </div>
+  </footer>
+
+  <!-- Popup Cart -->
+  <div id="cartPopup" class="popup">
+    <div class="popup-content">
+      <header class="popup-header">
+        <h3>Keranjang Belanja</h3>
+        <button class="close-x" onclick="closeCartPopup()">✕</button>
+      </header>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">Total: <span id="cartTotal">Rp 0</span></div>
+        <div class="cart-actions">
+          <button class="btn" onclick="clearCart()">Kosongkan</button>
+          <button class="btn primary" onclick="checkout()">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
